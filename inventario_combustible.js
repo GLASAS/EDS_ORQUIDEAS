@@ -15,7 +15,7 @@ function actualizarNivelesTanquesUI(datosInventario, datosVentas) {
         }
     }
 
-    let datosC001 = { id: "C001", nombre: "ACPM", stockBase: 0, capacidadMax: 2300 };
+    let datosC001 = { id: "C001", nombre: "ACPM", stockBase: 0, capacidadMax: 2700 };
     let datosC002 = { id: "C002", nombre: "Gasolina Corriente", stockBase: 0, capacidadMax: 6300 };
 
     if (datosInventario && datosInventario.length > 1) {
